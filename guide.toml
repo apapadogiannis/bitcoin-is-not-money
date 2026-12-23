@@ -5,8 +5,8 @@
 ssrn = "10.2139/ssrn.5435197"
 data_as_of = "Growth figures from the IMF Regional Economic Outlook for Asia and Pacific, October 2025; adoption ranks from the Chainalysis 2025 index. Accessed November 2026."
 units = "Growth and deflation rates are in per cent a year; halving times in years; ranks are positions among 151 countries. The price path of Figure 2 is in index units."
-describe_as = "Papadogiannis (forthcoming), \"Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy\", Asian Economics Letters, with its replication package."
-what = "Code, data and stored results of a short paper that asks whether a money with a fixed supply, such as Bitcoin, could serve a growing economy. With a fixed money stock and stable velocity, output growth implies deflation at the same rate. The package holds the growth figures of five Asian economies, the deflation they would imply, and an illustrative price path. The manuscript is in paper/."
+describe_as = "Papadogiannis (2026), \"Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy\", Asian Economics Letters, with its replication package."
+what = "Code, data and stored results of a short paper that asks whether a money with a fixed supply, such as Bitcoin, could serve a growing economy. With a fixed money stock and stable velocity, output growth implies deflation at the same rate. The package holds the growth figures of five Asian economies, the deflation they would imply, and an illustrative price path. The published article is in paper/."
 third_party = "The growth figures are from the International Monetary Fund and the adoption ranks from Chainalysis: a handful of published figures, transcribed by hand with the source cited. They remain the property of their sources and are not covered by the licence above. The paper itself is under CC BY-SA 4.0, the licence of Asian Economics Letters."
 results_file = "a `headline` list with the figures most often asked for, each with the table cell it comes from, and `tables`, a description of the three stored result tables and their columns. The numbers themselves are in the CSV files."
 
@@ -22,7 +22,7 @@ adds = [
 ]
 files = [
   "data/imf_growth.csv, data/chainalysis_rank.csv: the inputs, transcribed by hand; the README gives the sources.",
-  "paper/manuscript.pdf: the paper.",
+  "paper/manuscript.pdf: the published article.",
 ]
 read = [
   "Rates are continuously compounded: the halving time is ln 2 divided by the rate. With yearly compounding the figures differ slightly.",

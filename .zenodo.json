@@ -1,7 +1,7 @@
 {
   "title": "Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy: replication package",
   "upload_type": "software",
-  "description": "Replication package for the paper forthcoming in Asian Economics Letters. From the quantity identity, a hard-capped monetary base with stable velocity turns output growth at rate g into deflation at rate g; the paper applies this to fast-growing Asian economies where crypto adoption is highest. Includes the data behind Figure 1 (IMF growth projections, Chainalysis adoption ranks), the scripts that produce all three figures and the numbers derived in the text.",
+  "description": "Replication package for the article published in Asian Economics Letters 7(4) (2026). From the quantity identity, a hard-capped monetary base with stable velocity turns output growth at rate g into deflation at rate g; the paper applies this to fast-growing Asian economies where crypto adoption is highest. Includes the data behind Figure 1 (IMF growth projections, Chainalysis adoption ranks), the scripts that produce all three figures and the numbers derived in the text.",
   "creators": [
     {
       "name": "Papadogiannis, Agisilaos",
@@ -19,6 +19,11 @@
   ],
   "license": "MIT",
   "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.46557/001c.175837",
+      "scheme": "doi"
+    },
     {
       "relation": "isSupplementTo",
       "identifier": "https://ssrn.com/abstract=5435197",

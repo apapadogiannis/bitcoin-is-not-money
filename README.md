@@ -1,11 +1,12 @@
 # Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy
 
 [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24249917-007ec6)](https://doi.org/10.5281/zenodo.24249917)
+[![Article](https://img.shields.io/badge/Asian%20Economics%20Letters-10.46557%2F001c.175837-1f4e79)](https://doi.org/10.46557/001c.175837)
 [![SSRN](https://img.shields.io/badge/SSRN-10.2139%2Fssrn.5435197-1f4e79)](https://doi.org/10.2139/ssrn.5435197)
 [![replication](https://github.com/apapadogiannis/bitcoin-is-not-money/actions/workflows/replicate.yml/badge.svg)](https://github.com/apapadogiannis/bitcoin-is-not-money/actions/workflows/replicate.yml)
 
-Replication package for the paper by Agisilaos Papadogiannis, forthcoming in *Asian Economics Letters*.
-Paper: `paper/manuscript.pdf` (author version, with LaTeX and Word sources); preprint on SSRN: [doi:10.2139/ssrn.5435197](https://doi.org/10.2139/ssrn.5435197).
+Replication package for the paper by Agisilaos Papadogiannis, published in *Asian Economics Letters* 7(4) (2026).
+Paper: `paper/manuscript.pdf` (the published article, open access under CC BY-SA 4.0, preceded by one page of credits); journal page: [doi:10.46557/001c.175837](https://doi.org/10.46557/001c.175837); on SSRN: [doi:10.2139/ssrn.5435197](https://doi.org/10.2139/ssrn.5435197).
 Archived on Zenodo: [doi:10.5281/zenodo.24249917](https://doi.org/10.5281/zenodo.24249917).
 
 ## For AI agents and programs
@@ -40,7 +41,7 @@ scripts/    one script per figure or calculation (see below)
 outputs/    the tables behind the figures and the numbers quoted in the text (CSV); results.json describes them
 llms.txt    guide for AI agents and programs, generated; guide.toml holds its statements about this package
 figures/    the three figures (PNG and PDF)
-paper/      the manuscript PDF, LaTeX source and Word file
+paper/      the published article with its first page of credits (manuscript.pdf), and the source of that page
 data/       all input data (see Data and licensing)
 ```
 
@@ -109,7 +110,8 @@ differ slightly between versions of the plotting library.
 
 ## Citation
 
-> Papadogiannis, A. (forthcoming). "Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy." *Asian Economics Letters*.
+> Papadogiannis, A. (2026). "Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy." *Asian Economics Letters* 7(4).
+> https://doi.org/10.46557/001c.175837
 > SSRN: https://doi.org/10.2139/ssrn.5435197
 
 Code and data:

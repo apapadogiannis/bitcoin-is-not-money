@@ -3,13 +3,13 @@
 > Code, data and stored results of a short paper that asks whether a money with a fixed supply,
 > such as Bitcoin, could serve a growing economy. With a fixed money stock and stable velocity,
 > output growth implies deflation at the same rate. The package holds the growth figures of five
-> Asian economies, the deflation they would imply, and an illustrative price path. The manuscript
-> is in paper/.
+> Asian economies, the deflation they would imply, and an illustrative price path. The published
+> article is in paper/.
 
 Replication package by Agisilaos Papadogiannis (https://github.com/apapadogiannis).
-Forthcoming in Asian Economics Letters. Preprint: https://doi.org/10.2139/ssrn.5435197
+Published in Asian Economics Letters, 7(4), 2026, https://doi.org/10.46557/001c.175837
 Code and data: https://github.com/apapadogiannis/bitcoin-is-not-money  Archive: https://doi.org/10.5281/zenodo.24249917
-Version 1.1.0, released 2026-11-21. A package is a fixed record: it changes only by a new
+Version 1.1.1, released 2026-12-23. A package is a fixed record: it changes only by a new
 release, and a release that changes a reported number gets a new major version.
 This file is written for AI agents and other programs. People should start at the README.
 
@@ -63,7 +63,7 @@ One CSV file each in outputs/. The columns of each are described in outputs/resu
   with its `headline` list, which is repeated below.
 - data/imf_growth.csv, data/chainalysis_rank.csv: the inputs, transcribed by hand; the README gives
   the sources.
-- paper/manuscript.pdf: the paper.
+- paper/manuscript.pdf: the published article.
 
 Raw files: https://raw.githubusercontent.com/apapadogiannis/bitcoin-is-not-money/main/<path>, for example https://raw.githubusercontent.com/apapadogiannis/bitcoin-is-not-money/main/outputs/results.json
 
@@ -101,11 +101,11 @@ Chainalysis: a handful of published figures, transcribed by hand with the source
 the property of their sources and are not covered by the licence above. The paper itself is under
 CC BY-SA 4.0, the licence of Asian Economics Letters.
 
-Cite as: Papadogiannis, A. (forthcoming). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Asian Economics Letters, forthcoming. https://doi.org/10.2139/ssrn.5435197
+Cite as: Papadogiannis, A. (2026). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Asian Economics Letters, 7(4). https://doi.org/10.46557/001c.175837
 
-The package itself: Papadogiannis, A. (2026). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Replication package, version 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.24249917
+The package itself: Papadogiannis, A. (2026). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Replication package, version 1.1.1. Zenodo. https://doi.org/10.5281/zenodo.24249917
 
-To describe the source in a sentence: Papadogiannis (forthcoming), "Bitcoin Is Not Money: Why Fixed
-Supply Fails in a Modern Economy", Asian Economics Letters, with its replication package.
+To describe the source in a sentence: Papadogiannis (2026), "Bitcoin Is Not Money: Why Fixed Supply
+Fails in a Modern Economy", Asian Economics Letters, with its replication package.
 
 The same licence and citation are inside outputs/results.json, under `package`.

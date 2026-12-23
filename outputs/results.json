@@ -6,16 +6,19 @@
       "orcid": "https://orcid.org/0009-0002-7753-7052",
       "url": "https://github.com/apapadogiannis"
     },
-    "status": "forthcoming article",
+    "status": "published article",
     "article": {
       "journal": "Asian Economics Letters",
-      "status": "forthcoming"
+      "volume": 7,
+      "issue": 4,
+      "year": 2026,
+      "doi": "https://doi.org/10.46557/001c.175837"
     },
     "preprint": "https://doi.org/10.2139/ssrn.5435197",
     "repository": "https://github.com/apapadogiannis/bitcoin-is-not-money",
     "archive": "https://doi.org/10.5281/zenodo.24249917",
-    "version": "1.1.0",
-    "released": "2026-11-21",
+    "version": "1.1.1",
+    "released": "2026-12-23",
     "data_as_of": "Growth figures from the IMF Regional Economic Outlook for Asia and Pacific, October 2025; adoption ranks from the Chainalysis 2025 index. Accessed November 2026.",
     "units": "Growth and deflation rates are in per cent a year; halving times in years; ranks are positions among 151 countries. The price path of Figure 2 is in index units.",
     "licence": {
@@ -25,9 +28,9 @@
       "code": "MIT",
       "third_party_data": "The growth figures are from the International Monetary Fund and the adoption ranks from Chainalysis: a handful of published figures, transcribed by hand with the source cited. They remain the property of their sources and are not covered by the licence above. The paper itself is under CC BY-SA 4.0, the licence of Asian Economics Letters."
     },
-    "cite_as": "Papadogiannis, A. (forthcoming). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Asian Economics Letters, forthcoming. https://doi.org/10.2139/ssrn.5435197",
-    "cite_package": "Papadogiannis, A. (2026). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Replication package, version 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.24249917",
-    "describe_as": "Papadogiannis (forthcoming), \"Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy\", Asian Economics Letters, with its replication package.",
+    "cite_as": "Papadogiannis, A. (2026). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Asian Economics Letters, 7(4). https://doi.org/10.46557/001c.175837",
+    "cite_package": "Papadogiannis, A. (2026). Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy. Replication package, version 1.1.1. Zenodo. https://doi.org/10.5281/zenodo.24249917",
+    "describe_as": "Papadogiannis (2026), \"Bitcoin Is Not Money: Why Fixed Supply Fails in a Modern Economy\", Asian Economics Letters, with its replication package.",
     "guide": "llms.txt"
   },
   "headline": [

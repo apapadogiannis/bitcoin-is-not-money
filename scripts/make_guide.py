@@ -147,12 +147,12 @@ def main():
         article = {"journal": paper["journal"], "status": "forthcoming", **({"year": int(year)} if "year" in paper else {})}
     elif published:
         place = str(paper["volume"]) + (f"({paper['issue']})" if "issue" in paper else "")
-        pages = f"{paper['start']}-{paper['end']}" if "end" in paper else str(paper["start"])
+        pages = f"{paper['start']}-{paper['end']}" if "end" in paper else str(paper.get("start", ""))   # empty: the journal gives neither
         link = paper.get("url") or "https://doi.org/" + paper["doi"]
-        cite = f"Papadogiannis, A. ({paper['year']}). {title}. {paper['journal']}, {place}, {pages}. {link}"
+        cite = f"Papadogiannis, A. ({paper['year']}). {title}. {paper['journal']}, {place}{', ' + pages if pages else ''}. {link}"
         article = {"journal": paper["journal"], "volume": int(paper["volume"]),
                    **({"issue": int(paper["issue"])} if "issue" in paper else {}),
-                   ("pages" if "end" in paper else "article_number"): pages, "year": int(paper["year"]), "doi": link}
+                   **({"pages" if "end" in paper else "article_number": pages} if pages else {}), "year": int(paper["year"]), "doi": link}
     else:
         cite = f"Papadogiannis, A. ({paper['year']}). {title}. Working paper. https://doi.org/{g['ssrn']}"
         article = None
@@ -200,7 +200,7 @@ def main():
 
     item = lambda t: wrap(t, first="- ", rest="  ")
     step = lambda i, t: wrap(t, first=f"{i}. ", rest="   ")
-    status = (f"Published in {paper['journal']}, {place}, {paper['year']}, {'pp. ' if 'end' in paper else 'article '}{pages}: {link}"
+    status = (f"Published in {paper['journal']}, {place}, {paper['year']}, {'pp. ' + pages + ', ' if 'end' in paper else 'article ' + pages + ', ' if pages else ''}{link}"
               if published else
               f"Forthcoming in {paper['journal']}{' (' + paper['year'] + ')' if 'year' in paper else ''}. "
               f"Preprint: https://doi.org/{g['ssrn']}"

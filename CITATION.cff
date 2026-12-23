@@ -5,8 +5,8 @@ authors:
   - family-names: Papadogiannis
     given-names: Agisilaos
     orcid: "https://orcid.org/0009-0002-7753-7052"
-date-released: 2026-11-21
-version: "1.1.0"
+date-released: 2026-12-23
+version: "1.1.1"
 doi: "10.5281/zenodo.24249917"
 license:
   - MIT
@@ -19,5 +19,7 @@ preferred-citation:
     - family-names: Papadogiannis
       given-names: Agisilaos
   journal: "Asian Economics Letters"
-  url: "https://ssrn.com/abstract=5435197"
-  status: in-press
+  volume: 7
+  issue: 4
+  year: 2026
+  doi: "10.46557/001c.175837"
